@@ -1,0 +1,61 @@
+/* Contenedor general */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 16px;
+  background: linear-gradient(135deg, #eef2f7 0%, #dce3ec 100%);
+}
+
+/* Tarjeta del login */
+.card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 36px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.10);
+  border: 1px solid #e5e7eb;
+  animation: fadeIn 0.25s ease-out;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+}
+
+/* Título */
+.title {
+  text-align: center;
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 28px;
+  letter-spacing: -0.5px;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 450px) {
+  .card {
+    padding: 32px 24px;
+    border-radius: 14px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}

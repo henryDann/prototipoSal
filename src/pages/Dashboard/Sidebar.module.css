@@ -1,0 +1,42 @@
+.sidebar {
+    width: 240px;
+    background: #f8fafc;
+    height: calc(100vh - 64px);
+    border-right: 1px solid #e2e8f0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.item {
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #334155;
+    transition: 0.2s;
+}
+
+.item:hover {
+    background: #e2e8f0;
+}
+
+.logout {
+    padding: 10px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.logout:hover {
+    background: #dc2626;
+}

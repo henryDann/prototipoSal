@@ -1,0 +1,49 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.contentWrapper {
+  display: flex;
+  height: 100%;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+  background: #f1f5f9;
+}
+
+.title {
+  font-size: 24px;
+  color: #1e293b;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  width: 260px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  color: #334155;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e3a8a;
+}
